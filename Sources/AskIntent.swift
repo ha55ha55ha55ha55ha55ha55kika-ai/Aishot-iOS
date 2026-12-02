@@ -6,7 +6,7 @@ struct AskAIIntent: AppIntent {
     static var description = IntentDescription("Отправляет скриншот выбранному ИИ и возвращает ответ текстом.")
     static var openAppWhenRun: Bool = false
 
-    @Parameter(title: "Скриншот", supportedContentTypes: [.image])
+    @Parameter(title: "Скриншот", supportedTypeIdentifiers: ["public.image"])
     var screenshot: IntentFile
 
     static var parameterSummary: some ParameterSummary {
